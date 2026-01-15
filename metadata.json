@@ -1,0 +1,7 @@
+{
+  "name": "Hindi Voice Studio",
+  "description": "A high-quality Hindi text-to-speech generator optimized for creators, featuring natural Indian male voices with calm, conversational tones perfect for Reels and educational content.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
